@@ -1,0 +1,28 @@
+.header-wrapper{
+
+    display: flex;
+    justify-content: space-between;
+    max-width: 968px;
+    margin: 30px auto;
+    align-items: center;
+}
+
+.header-wrapper ul{
+
+    display: flex;
+    list-style: none;
+    gap:10px
+}
+.active{
+    position: relative;
+}
+.active::before {
+    content: "";
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    background-color:var(--primary-color);
+    left: 50%;
+    top: 26px;
+    border-radius: 100%;
+}

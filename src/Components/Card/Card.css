@@ -1,0 +1,6 @@
+.card-wrapper img{
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+    width: 30%;
+}
